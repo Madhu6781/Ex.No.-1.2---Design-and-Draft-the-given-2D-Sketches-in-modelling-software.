@@ -33,10 +33,13 @@
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+
+ <img width="1920" height="1025" alt="EX-1 2" src="https://github.com/user-attachments/assets/57eba621-46f1-4322-8a83-7495dab037ae" />
 
  ## OUTPUT
- 
+
+<img width="1919" height="1030" alt="EX-1 2(D)" src="https://github.com/user-attachments/assets/986b403a-6d38-49ab-b425-4f5f765e8ef3" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
